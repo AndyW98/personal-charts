@@ -2,7 +2,7 @@
 
 [FileRise](https://github.com/error311/FileRise) web file manager. Volumes: `uploads` (the managed files), `users`, `metadata`.
 
-App version: `v3.42.0` (override with `image.tag`).
+App version: `v3.48.0` (override with `image.tag`).
 
 Put `PERSISTENT_TOKENS_KEY` in a Secret and set `existingSecret`. To browse other volumes, mount them under `/var/www/uploads/<name>` with `extraVolumes`/`extraVolumeMounts`.
 

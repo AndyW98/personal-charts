@@ -2,8 +2,8 @@ apiVersion: v2
 name: marinara-engine
 description: Marinara Engine - a self-hosted, AI-powered chat, roleplay and game engine
 type: application
-version: 0.3.0
-appVersion: "2.5.2"
+version: 0.3.1
+appVersion: "2.5.3"
 home: https://github.com/Pasta-Devs/Marinara-Engine
 sources:
   - https://github.com/Pasta-Devs/Marinara-Engine

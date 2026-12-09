@@ -8,7 +8,7 @@ LABEL org.opencontainers.image.source="https://github.com/AndyW98/personal-chart
 
 # opencode release to install (https://github.com/anomalyco/opencode/releases).
 # CI passes the chart's appVersion (charts/opencode-kali/Chart.yaml).
-ARG APP_VERSION=1.19.5
+ARG APP_VERSION=1.19.6
 # Kali packages to install. kali-linux-headless is Kali's default CLI tool set;
 # set to "" for a minimal image (used for CI) or e.g. "kali-linux-large".
 ARG KALI_PACKAGES="kali-linux-headless"

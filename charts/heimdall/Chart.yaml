@@ -2,8 +2,8 @@ apiVersion: v2
 name: heimdall
 description: Heimdall - application dashboard (LinuxServer.io image)
 type: application
-version: 0.2.0
-appVersion: "v2.8.4-ls372"
+version: 0.2.1
+appVersion: "v2.8.5-ls376"
 home: https://heimdall.site
 sources:
   - https://github.com/linuxserver/Heimdall

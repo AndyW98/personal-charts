@@ -35,7 +35,7 @@ backup:
     subPath: ""
   image:
     repository: docker.io/library/busybox
-    tag: "1.37"
+    tag: "1.38"
     pullPolicy: IfNotPresent
 
 # ── App configuration ──────────────────────────────────────────────────────

@@ -2,9 +2,9 @@ apiVersion: v2
 name: opencode-kali
 description: opencode headless server (`opencode serve`) in a Kali Linux container
 type: application
-version: 0.2.0
+version: 0.2.1
 # opencode version baked into the image (images/opencode-kali).
-appVersion: "1.19.5"
+appVersion: "1.19.6"
 home: https://opencode.ai
 sources:
   - https://github.com/anomalyco/opencode

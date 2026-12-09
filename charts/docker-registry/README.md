@@ -2,7 +2,7 @@
 
 A private OCI/Docker image registry ([CNCF Distribution](https://distribution.github.io/distribution/)) storing images in `/var/lib/registry`.
 
-App version: `3.1.2` (override with `image.tag`).
+App version: `3.1.3` (override with `image.tag`).
 
 Configure it through `env` as `REGISTRY_<SECTION>_<KEY>`. For basic auth, create a Secret with an `htpasswd` key (`htpasswd -Bbn user pass`) and set `auth.htpasswdSecret`. `service.type: NodePort` with `service.nodePort` lets nodes pull from `localhost:<nodePort>`. Large pushes through an ingress may need a bigger proxy body size.
 

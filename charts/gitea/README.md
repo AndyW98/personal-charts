@@ -2,7 +2,7 @@
 
 [Gitea](https://gitea.com) as a single pod using the rootful `gitea/gitea` image. Everything (app.ini, repositories, LFS, SQLite DB, SSH host keys) lives in `/data`.
 
-App version: `28.3.0` (override with `image.tag`).
+App version: `28.4.0` (override with `image.tag`).
 
 Configure app.ini through `env` as `GITEA__<section>__<KEY>`. Git over SSH uses a separate `<fullname>-ssh` Service (`ssh.service.type: NodePort` to expose it). For an external database, set the `GITEA__database__*` vars, with the password from `existingSecret`.
 

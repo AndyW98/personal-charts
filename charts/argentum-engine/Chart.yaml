@@ -2,7 +2,7 @@ apiVersion: v2
 name: argentum-engine
 description: Argentum Engine - an unofficial Magic The Gathering rules engine and web client with built-in, LLM or Jev AI opponents
 type: application
-version: 0.1.0
+version: 0.1.1
 # Upstream only publishes `latest`; values.yaml pins the image digests.
 appVersion: "latest"
 home: https://github.com/wingedsheep/argentum-engine

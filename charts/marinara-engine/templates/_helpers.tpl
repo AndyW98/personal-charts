@@ -46,7 +46,7 @@ app.kubernetes.io/instance: {{ .Release.Name }}
 {{- end }}
 
 {{/*
-Image tag: explicit tag, else appVersion, plus "-<variant>" (e.g. 2.5.2-lite).
+Image tag: explicit tag, else appVersion, plus "-<variant>" (e.g. 2.5.3-lite).
 */}}
 {{- define "marinara-engine.imageTag" -}}
 {{- $tag := .Values.image.tag | default .Chart.AppVersion | toString -}}

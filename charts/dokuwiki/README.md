@@ -2,7 +2,7 @@
 
 [DokuWiki](https://www.dokuwiki.org) using the LinuxServer.io image. Wiki data lives in `/config`.
 
-App version: `2026-07-14c-ls333` (override with `image.tag`).
+App version: `2026-07-14d-ls339` (override with `image.tag`).
 
 ## Storage
 

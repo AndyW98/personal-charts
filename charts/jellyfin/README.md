@@ -2,7 +2,7 @@
 
 [Jellyfin](https://jellyfin.org) media server using the LinuxServer.io image. Volumes: `config`, `cache`, `media`.
 
-App version: `12.4ubu2604-ls59` (override with `image.tag`).
+App version: `12.4ubu2604-ls63` (override with `image.tag`).
 
 Set `hostPort: 8096` to also expose the server on the node's IP.
 

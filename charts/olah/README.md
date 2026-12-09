@@ -3,7 +3,7 @@
 [Olah](https://github.com/vtuber-plan/olah) is a self-hosted Hugging Face mirror. It proxies `huggingface.co` and
 caches models, datasets and spaces block by block as clients download them, so later downloads come from the cluster.
 
-App version: `0.5.4` (override with `image.tag`). The image is upstream's `xiahan2019/olah` from Docker Hub.
+App version: `0.5.6` (override with `image.tag`). The image is upstream's `xiahan2019/olah` from Docker Hub.
 
 ## Install
 

@@ -2,7 +2,7 @@
 
 [Heimdall](https://heimdall.site) application dashboard using the LinuxServer.io image. Data lives in `/config`.
 
-App version: `v2.8.4-ls372` (override with `image.tag`).
+App version: `v2.8.5-ls376` (override with `image.tag`).
 
 ## Storage
 

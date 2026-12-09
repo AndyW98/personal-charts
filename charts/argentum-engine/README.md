@@ -22,7 +22,7 @@ kubectl -n mtg port-forward svc/mtg-argentum-engine-frontend 8080:80
 |-----------|--------------|-------|
 | `backend` | Spring Boot game server, `:8080` (`/api`, `/game` WebSocket) | 1 replica with `Recreate`, because games live in memory and a restart drops games in progress |
 | `frontend` | nginx serving the web client | The chart's own nginx config proxies `/api` and `/game` to the backend, running unprivileged on 8080 |
-| `redis` | `redis:8.6-alpine` StatefulSet, append-only, 1Gi PVC | Upstream's cache. Use `redis.external.host` for your own Redis, or `redis.enabled=false` to skip it |
+| `redis` | `redis:8.8-alpine` StatefulSet, append-only, 1Gi PVC | Upstream's cache. Use `redis.external.host` for your own Redis, or `redis.enabled=false` to skip it |
 
 Upstream only publishes `latest` images, for amd64 only. `backend.image.digest`
 and `frontend.image.digest` pin the builds this chart version was made with.

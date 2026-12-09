@@ -2,8 +2,8 @@ apiVersion: v2
 name: dokuwiki
 description: DokuWiki - simple, database-free wiki (LinuxServer.io image)
 type: application
-version: 0.2.0
-appVersion: "2026-07-14c-ls333"
+version: 0.2.1
+appVersion: "2026-07-14d-ls339"
 home: https://www.dokuwiki.org
 sources:
   - https://github.com/linuxserver/docker-dokuwiki

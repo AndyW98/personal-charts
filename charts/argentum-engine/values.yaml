@@ -167,7 +167,7 @@ redis:
     port: 6379
   image:
     repository: redis
-    tag: 8.6-alpine
+    tag: 8.8-alpine
     pullPolicy: IfNotPresent
   ttlMinutes: 1440
   persistence:
