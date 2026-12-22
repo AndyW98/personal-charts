@@ -3,7 +3,7 @@
 [Olah](https://github.com/vtuber-plan/olah) is a self-hosted Hugging Face mirror. It proxies `huggingface.co` and
 caches models, datasets and spaces block by block as clients download them, so later downloads come from the cluster.
 
-App version: `0.5.4` (override with `image.tag`). The image is upstream's `xiahan2019/olah` from Docker Hub.
+App version: `0.5.6` (override with `image.tag`). The image is upstream's `xiahan2019/olah` from Docker Hub.
 
 ## Install
 
@@ -21,9 +21,8 @@ hf download openai-community/gpt2
 Clients keep using their own `HF_TOKEN` for gated and private repos; Olah forwards it and stores no token. Nothing
 authenticates clients, so anyone who can reach the Service or ingress can download through it.
 
-Olah's two HTML pages (the landing page at `/` and the cache listing at `/repos`) return 500 in the `0.5.4` image:
-it ships a Starlette release that dropped the template call Olah uses. The API and download routes don't use
-templates. Olah has no health endpoint, so the probes and `helm test` request `/docs` instead.
+Olah has no health endpoint, so the probes and `helm test` request `/docs`, which it serves without contacting the
+upstream.
 
 ## Configuration
 

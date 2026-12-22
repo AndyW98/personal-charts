@@ -65,7 +65,7 @@ backend:
     # Defaults to the chart appVersion ("latest").
     tag: ""
     # Pinned so a chart version always deploys the same build (amd64 only).
-    digest: sha256:2d8f1a490d070f49848d15320c449bdc44189d9105d5a666de940d7cfd2f7abf
+    digest: sha256:1fa1f164cae2c496800349c0adbcd8fa2216860b1e4863c5730b2f7221bd4dad
     pullPolicy: IfNotPresent
   javaOpts: "-XX:MaxRAMPercentage=75 -XX:+ExitOnOutOfMemoryError"
   # Any other upstream setting as NAME: value, e.g.
@@ -125,7 +125,7 @@ frontend:
   image:
     repository: ghcr.io/wingedsheep/argentum-engine/frontend
     tag: ""
-    digest: sha256:7e516ce2431926d68dd73067138829d7e2bd8ee1ae82b9012725a209ce59b78f
+    digest: sha256:fefe82e5a59554471a3211a539e37f097abdb6a595bfd504b0803856ff42bc01
     pullPolicy: IfNotPresent
   resources:
     requests:
@@ -167,7 +167,7 @@ redis:
     port: 6379
   image:
     repository: redis
-    tag: 8.6-alpine
+    tag: 8.12-alpine
     pullPolicy: IfNotPresent
   ttlMinutes: 1440
   persistence:

@@ -13,7 +13,7 @@ ARG NODE_IMAGE=docker.io/library/node:24-slim
 FROM ${NODE_IMAGE} AS download
 # Foundry version (generation.build) the zip must contain. CI passes the chart's
 # appVersion (charts/foundryvtt/Chart.yaml).
-ARG APP_VERSION=14.359
+ARG APP_VERSION=14.371
 ARG FOUNDRY_STUB=0
 RUN apt-get update \
  && apt-get install -y --no-install-recommends ca-certificates curl unzip \
@@ -51,7 +51,7 @@ RUN node -e ' \
   console.log(`Foundry ${v}`);'
 
 FROM ${NODE_IMAGE}
-ARG APP_VERSION=14.359
+ARG APP_VERSION=14.371
 LABEL org.opencontainers.image.source="https://github.com/AndyW98/personal-charts" \
       org.opencontainers.image.description="Foundry Virtual Tabletop" \
       org.opencontainers.image.version="${APP_VERSION}"
