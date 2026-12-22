@@ -35,6 +35,9 @@ helm upgrade --install marinara personal-charts/marinara-engine \
 - **Non-root.** The pod runs as uid/gid 1000 (`node`) with `fsGroup: 1000`.
   The upstream entrypoint chowns `/app/data` only when started as root; here
   `fsGroup` handles volume ownership instead.
+- **Upgrades are one-way.** Marinara 2.5.3 and 2.5.4 each convert the files in
+  `/app/data` to a newer storage format that older versions can't read. Back
+  up the volume before upgrading from chart 0.3.0 or earlier.
 - **Health** is checked at `/api/health`, which Marinara serves without auth.
 
 ## Access and login

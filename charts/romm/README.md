@@ -2,7 +2,7 @@
 
 [RomM](https://romm.app) ROM manager, with an optional bundled single-pod MariaDB.
 
-App version: `5.4.1` (override with `image.tag`).
+App version: `5.5.2` (override with `image.tag`).
 
 ### Secrets
 

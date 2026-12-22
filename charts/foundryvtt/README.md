@@ -6,7 +6,7 @@ image is only built on demand by the **Build foundryvtt image** workflow
 ([`.github/workflows/foundryvtt-image.yaml`](../../.github/workflows/foundryvtt-image.yaml), which has the steps).
 CI tests the chart against a placeholder image with no Foundry code. Foundry's user data (`Config/`, `Data/`, `Logs/`, `Backups/`) lives in `/foundrydata`.
 
-App version: `14.359` (override with `image.tag`).
+App version: `14.371` (override with `image.tag`).
 
 The image and pod run as UID/GID 1000. A `hostPath` data directory must already belong to that user.
 
